@@ -16,4 +16,4 @@ Software Engineering student at **İstanbul Okan University**, interested in AI/
 
 ### Contact
 - Email: ilkercaliskan331@gmail.com
-- LinkedIn: [İlker Çalışkan](https://www.linkedin.com/in/i%CC%87lker%C3%A7al%C4%B1%C5%9Fkan/)
+- LinkedIn: [linkedin.com/in/ilker-caliskan](https://www.linkedin.com/in/ilker-caliskan/)
