@@ -12,6 +12,7 @@ Software Engineering student at **İstanbul Okan University**, interested in AI/
 - Linear algebra and probability & statistics for machine learning
 
 ### Projects
+- [**Splat Real Estate Viewer**](https://github.com/retr0-ss/Splat-Real-Estate-Viewer): 3D Gaussian splat virtual tour platform for real estate listings with token-protected links, an admin panel and privacy-first analytics (Node.js, PostgreSQL, PlayCanvas)
 - [**Mini Cipher**](https://github.com/retr0-ss/Mini-Cipher): Windows file encryption/decryption tool in C using a repeating-key XOR cipher and Win32 file dialogs
 
 ### Contact
